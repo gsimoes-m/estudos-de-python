@@ -1,0 +1,32 @@
+# For Range
+
+## O uso de For com Range
+
+Utilizado para repetir um bloco de código uma quantidade determinada de vezes.
+
+## Sintaxe
+
+```python
+for i in range(inicio, fim, passo):
+    ...
+```
+
+## EXEMPLO:
+
+```python
+for i in range(1, 6):
+    print(i)
+```
+
+## EXEMPLO 2:
+
+```python
+for i in range(0, 10, 2):
+    print(i)
+```
+
+## Observações
+
+- O último número não é incluído.
+- O terceiro parâmetro representa o passo.
+- Muito utilizado quando sabemos exatamente quantas repetições serão necessárias.
