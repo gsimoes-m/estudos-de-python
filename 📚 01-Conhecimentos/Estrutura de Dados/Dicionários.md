@@ -39,7 +39,7 @@ Ana
 ## Veja também
 
 - [[Métodos de Dicionários]]
-- [[keys()]]
-- [[values()]]
-- [[items()]]
+- [[keys]]
+- [[values]]
+- [[items]]
 - [[Listas]]

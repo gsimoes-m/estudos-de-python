@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Fundamentos/Input.md",
+                "file": "📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/insert.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Input"
+              "title": "insert"
             }
           }
         ]
@@ -171,19 +171,9 @@
               "icon": "calendar-with-checkmark",
               "title": "Calendar"
             }
-          },
-          {
-            "id": "61ee41e7ae9a2017",
-            "type": "leaf",
-            "state": {
-              "type": "copilot-chat-view",
-              "state": {},
-              "icon": "message-square",
-              "title": "Copilot"
-            }
           }
         ],
-        "currentTab": 6
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
@@ -198,40 +188,42 @@
       "templates:Inserir modelo": false,
       "command-palette:Abrir paleta de comandos": false,
       "bases:Criar nova base": false,
-      "obsidian-git:Open Git source control": false,
-      "copilot:Open Copilot Chat": false
+      "obsidian-git:Open Git source control": false
     }
   },
-  "active": "61ee41e7ae9a2017",
+  "active": "0184659411d7dc17",
   "lastOpenFiles": [
-    "copilot/copilot-custom-prompts/Clip Web Page.md",
-    "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
-    "copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
-    "copilot/copilot-custom-prompts/Rewrite as tweet.md",
-    "copilot/copilot-custom-prompts/Remove URLs.md",
-    "copilot/copilot-custom-prompts/Generate glossary.md",
-    "copilot/copilot-custom-prompts/Generate table of contents.md",
-    "copilot/copilot-custom-prompts/Make longer.md",
-    "copilot/copilot-custom-prompts/Make shorter.md",
-    "copilot/copilot-custom-prompts/Emojify.md",
-    "copilot/copilot-custom-prompts/Explain like I am 5.md",
-    "copilot/copilot-custom-prompts/Simplify.md",
-    "copilot/copilot-custom-prompts/Summarize.md",
-    "copilot/copilot-custom-prompts/Translate to Chinese.md",
-    "copilot/copilot-custom-prompts/Fix grammar and spelling.md",
-    "copilot/copilot-custom-prompts",
+    "copilot/copilot-conversations/how_can_i_hide_the_copilots_prompts._They_are_appearing@20260723_000808.md",
+    "copilot/copilot-conversations",
     "copilot",
+    "count().md",
+    "plugins/copilot/copilot-custom-prompts/Explain like I am 5.md",
+    "plugins/copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
+    "plugins",
+    "📚 01-Conhecimentos/Estrutura de Dados/Dicionários.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop.md",
+    "📚 01-Conhecimentos/Fundamentos/Input.md",
+    "plugins/copilot/copilot-custom-prompts/Clip Web Page.md",
+    "plugins/copilot/copilot-custom-prompts/Rewrite as tweet thread.md",
+    "plugins/copilot/copilot-custom-prompts/Rewrite as tweet.md",
+    "plugins/copilot/copilot-custom-prompts/Remove URLs.md",
+    "plugins/copilot/copilot-custom-prompts/Generate glossary.md",
+    "plugins/copilot/copilot-custom-prompts/Generate table of contents.md",
+    "plugins/copilot/copilot-custom-prompts/Make longer.md",
+    "plugins/copilot/copilot-custom-prompts/Make shorter.md",
+    "plugins/copilot/copilot-custom-prompts/Emojify.md",
+    "plugins/copilot/copilot-custom-prompts/Simplify.md",
+    "plugins/copilot/copilot-custom-prompts/Summarize.md",
+    "plugins/copilot/copilot-custom-prompts/Translate to Chinese.md",
+    "plugins/copilot/copilot-custom-prompts/Fix grammar and spelling.md",
+    "plugins/copilot/copilot-custom-prompts",
+    "plugins/copilot",
     "📚 01-Conhecimentos/Fundamentos/Tipos de dados.md",
     "📚 01-Conhecimentos/Controle de Fluxo/for.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas.md",
     "enumerate().md",
     "📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas.md",
     "📚 01-Conhecimentos/Controle de Fluxo/while true.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/count.md",
-    "📚 01-Conhecimentos/Fundamentos/Conversão de tipos.md",
-    "📚 01-Conhecimentos/Fundamentos/Tipos de Dados/int.md",
-    "📚 01-Conhecimentos/Fundamentos/Tipos de Dados/str.md",
-    "📚 01-Conhecimentos/Fundamentos/Tipos de Dados/bool.md",
     "📚 01-Conhecimentos/Fundamentos/Tipos de Dados",
     "📚 01-Conhecimentos/Bibliotecas",
     "Sem título.base",

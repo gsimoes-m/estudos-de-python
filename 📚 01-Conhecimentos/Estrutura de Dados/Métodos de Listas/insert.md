@@ -69,5 +69,5 @@ Insere um novo elemento.
 ## Veja também
 
 - [[Listas]]
-- [[append()]]
+- [[append]
 - [[pop()]]

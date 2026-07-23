@@ -72,5 +72,5 @@ IndexError
 ## Veja também
 
 - [[Listas]]
-- [[remove()]]
-- [[append()]]
+- [[remove]]
+- [[append]]
