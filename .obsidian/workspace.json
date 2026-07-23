@@ -11,10 +11,14 @@
             "id": "0184659411d7dc17",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "type": "markdown",
+              "state": {
+                "file": "🗺️ 05-ROADMAP/PROXIMAS MATERIAS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "PROXIMAS MATERIAS"
             }
           }
         ]

@@ -1,5 +1,11 @@
 Python Aplicado
 
+
+Módulo 5 - Bibliotecas
+	math
+	pandas
+	calendar
+	
 Módulo 6 — Arquivos
     open()
     leitura
