@@ -48,5 +48,4 @@ Pode dirigir
 
 - [[Condições]]
 - [[Operadores de Comparação]]
-- [[If]]
 - [[While]]

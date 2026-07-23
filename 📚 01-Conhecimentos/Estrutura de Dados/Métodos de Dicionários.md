@@ -32,6 +32,4 @@ Os métodos permitem consultar, adicionar, copiar e remover informações de um 
 ## Veja também
 
 - [[Dicionários]]
-- [[get()]]
-- [[setdefault()]]
-- [[items()]]
+- [[Métodos de Dicionários]]

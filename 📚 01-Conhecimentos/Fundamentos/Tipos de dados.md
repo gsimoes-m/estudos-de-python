@@ -47,5 +47,5 @@ print(type(idade))
 
 - [[Variáveis]]
 - [[Conversão de Tipos]]
-- [[Funções Nativas]]
-- [[type()]]
+- [[Funções]]
+- [[type]]

@@ -37,4 +37,4 @@ João
 
 - [[Conversão de Tipos]]
 - [[Variáveis]]
-- [[Funções Nativas]]
+- [[Funções]]

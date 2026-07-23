@@ -48,7 +48,7 @@ Digite sua idade: 20
 
 - [[Tipos de Dados]]
 - [[Input]]
-- [[int()]]
-- [[float()]]
-- [[str()]]
-- [[bool()]]
+- [[int]]
+- [[float]]
+- [[str]]
+- [[bool]]

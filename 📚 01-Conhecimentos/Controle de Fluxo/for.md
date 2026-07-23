@@ -43,7 +43,8 @@ Carlos
 
 ## Veja também
 
-- [[Range()]]
-- [[enumerate()]]
+- [[range]]
+- [[for range]]
+- [[enumerate]]
 - [[Listas]]
 - [[Dicionários]]

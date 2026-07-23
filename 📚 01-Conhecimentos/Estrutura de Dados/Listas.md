@@ -36,10 +36,10 @@ print(nomes)
 ## Veja também
 
 - [[Métodos de Listas]]
-- [[append()]]
-- [[insert()]]
-- [[pop()]]
-- [[enumerate()]]
+- [[append]]]
+- [[insert]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop|pop]]
+- [[enumerate]]
 - [[For]]
 - [[Tuplas]]
 - [[Dicionários]]

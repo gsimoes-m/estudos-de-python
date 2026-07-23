@@ -202,9 +202,10 @@ if arquivo_existe:
 
 # Veja também
 
-- [[Exceções]]
-- [[try]]
-- [[except]]
-- [[finally]]
-- [[ValueError]]
-- [[TypeError]]
+- [[Condições]]
+- [[try-except-finally]]
+- [[for]]
+- [[for range]]
+- [[while true]]
+- [[while]]
+

@@ -89,5 +89,4 @@ TypeError
 ## Veja também
 
 - [[Listas]]
-- [[reverse()]]
-- [[index()]]
+- [[Métodos de Listas]]

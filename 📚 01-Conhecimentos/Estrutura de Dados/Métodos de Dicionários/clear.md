@@ -84,4 +84,12 @@ Remove a própria variável.
 ## Veja também
 
 - [[Dicionários]]
-- [[copy()]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/copy|copy]]
+- [[get]]
+- [[items]]
+- [[keys]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop|pop]]
+- [[popitem]]
+- [[setdefault]]
+- [[values]]
+- [[clear]]
