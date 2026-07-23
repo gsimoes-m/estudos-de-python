@@ -70,4 +70,4 @@ Insere um novo elemento.
 
 - [[Listas]]
 - [[append]]
-- [[pop()]]
+- [[pop]]
