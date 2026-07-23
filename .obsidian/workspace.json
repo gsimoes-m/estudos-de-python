@@ -11,13 +11,10 @@
             "id": "0184659411d7dc17",
             "type": "leaf",
             "state": {
-              "type": "bases",
-              "state": {
-                "file": "Sem título.base",
-                "viewName": "Tabela"
-              },
-              "icon": "lucide-table",
-              "title": "Sem título"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
             }
           }
         ]
