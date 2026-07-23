@@ -32,8 +32,7 @@ Os métodos permitem adicionar, remover, consultar e organizar os elementos de u
 ## Veja também
 
 - [[Listas]]
-- [[append()]]
+- [[append]]
 - [[insert]]
 - [[remove]]
 - [[sort]]
-- 

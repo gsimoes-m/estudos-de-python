@@ -72,5 +72,5 @@ Pois `append()` retorna `None`.
 
 - [[Listas]]
 - [[Métodos de Listas]]
-- [[insert()]]
-- [[pop()]]
+- [[insert]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop|pop]]

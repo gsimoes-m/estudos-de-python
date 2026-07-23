@@ -43,5 +43,5 @@ for numero in range(1, 6):
 ## Veja também
 
 - [[For]]
-- [[enumerate()]]
+- [[enumerate]]
 - [[Funções Nativas]]

@@ -90,5 +90,5 @@ Quando precisar repetir uma ação uma quantidade determinada de vezes.
 ## Veja também
 
 - [[For]]
-- [[enumerate()]]
+- [[enumerate]]
 - [[Listas]]

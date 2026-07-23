@@ -69,5 +69,5 @@ Apenas inverte a ordem.
 ## Veja também
 
 - [[Listas]]
-- [[sort()]]
+- [[sort]]
 - [[Métodos de Listas]]

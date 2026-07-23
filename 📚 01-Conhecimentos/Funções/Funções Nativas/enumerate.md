@@ -78,4 +78,4 @@ Quando precisar percorrer uma lista e também acessar a posição dos elementos.
 - [[For]]
 - [[Listas]]
 - [[Tuplas]]
-- [[range()]]
+- [[range]]

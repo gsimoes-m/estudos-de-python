@@ -64,5 +64,5 @@ ValueError
 ## Veja também
 
 - [[Listas]]
-- [[pop()]]
-- [[count()]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop|pop]]
+- [[count]]

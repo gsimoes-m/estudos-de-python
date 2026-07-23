@@ -65,5 +65,5 @@ ValueError
 ## Veja também
 
 - [[Listas]]
-- [[count()]]
+- [[count]]
 - [[Métodos de Listas]]
