@@ -11,10 +11,13 @@
             "id": "0184659411d7dc17",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "type": "bases",
+              "state": {
+                "file": "Sem título.base",
+                "viewName": "Tabela"
+              },
+              "icon": "lucide-table",
+              "title": "Sem título"
             }
           }
         ]
@@ -167,9 +170,19 @@
               "icon": "calendar-with-checkmark",
               "title": "Calendar"
             }
+          },
+          {
+            "id": "0c58a504424d13a8",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
@@ -189,6 +202,7 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "Sem título.base",
     "📚 01-Conhecimentos/Funções/Retorno Múltiplo.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/reverse.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/append.md",
@@ -217,12 +231,10 @@
     "plugins/copilot/copilot-custom-prompts/Generate glossary.md",
     "plugins/copilot/copilot-custom-prompts/Generate table of contents.md",
     "plugins/copilot/copilot-custom-prompts/Make longer.md",
-    "plugins/copilot/copilot-custom-prompts/Make shorter.md",
     "plugins/copilot/copilot-custom-prompts",
     "plugins/copilot",
     "📚 01-Conhecimentos/Fundamentos/Tipos de Dados",
     "📚 01-Conhecimentos/Bibliotecas",
-    "Sem título.base",
     "Sem título.canvas"
   ]
 }
