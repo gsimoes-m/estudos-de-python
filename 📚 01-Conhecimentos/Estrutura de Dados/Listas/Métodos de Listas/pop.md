@@ -72,5 +72,4 @@ IndexError
 ## Veja também
 
 - [[Listas]]
-- [[remove]]
-- [[append]]
+- [[Métodos de Listas]]

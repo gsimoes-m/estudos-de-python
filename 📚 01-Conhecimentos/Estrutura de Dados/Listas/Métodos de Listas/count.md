@@ -67,5 +67,4 @@ Retorna a quantidade de vezes que aparece.
 ## Veja também
 
 - [[Listas]]
-- [[index]]
 - [[Métodos de Listas]]

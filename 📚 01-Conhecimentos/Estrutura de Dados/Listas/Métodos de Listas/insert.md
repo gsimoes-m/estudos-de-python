@@ -69,5 +69,4 @@ Insere um novo elemento.
 ## Veja também
 
 - [[Listas]]
-- [[append]]
-- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/pop]]
+- [[Métodos de Listas]]

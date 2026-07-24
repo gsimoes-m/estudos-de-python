@@ -75,4 +75,3 @@ copia = nomes.copy()
 
 - [[Listas]]
 - [[Métodos de Listas]]
-- [[Dicionários]]

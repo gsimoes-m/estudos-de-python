@@ -80,12 +80,4 @@ KeyError
 ## Veja também
 
 - [[Dicionários]]
-- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/copy|copy]]
-- [[get]]
-- [[items]]
-- [[keys]]
-- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/pop|pop]]
-- [[popitem]]
-- [[setdefault]]
-- [[values]]
-- [[clear]]
+- [[Métodos de Dicionários]]

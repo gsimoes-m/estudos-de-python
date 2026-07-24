@@ -69,5 +69,4 @@ Apenas inverte a ordem.
 ## Veja também
 
 - [[Listas]]
-- [[sort]]
 - [[Métodos de Listas]]
