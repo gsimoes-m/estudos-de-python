@@ -6,11 +6,11 @@ catalogo = [{}]
 indice = 0
 while True:
     nova_chave = input("Digite um nome para a nova chave ou 0 para finalizar: ")
-    if nova_chave.isdigit() and nova_chave > 0:
-        print("Apenas o número zero é aceito neste controle")
-    elif nova_chave.isdigit() and nova_chave == 0:
+    if nova_chave == "0":
         print("Você finalizou o sistema!")
         break
+    elif nova_chave.isdigit():
+        print("Apenas o número zero é aceito neste controle")
     else:
         print(f"Nova chave de dicionário {nova_chave} cadastrada com sucesso!")
         valor = input(f"\nQual valor você quer agregar à {nova_chave}: ")
