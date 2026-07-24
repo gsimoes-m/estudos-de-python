@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
+                "file": "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/trim & strip.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "isdigit & isalpha"
+              "title": "trim & strip"
             }
           }
         ]
@@ -204,14 +204,14 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/upper.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/trim & strip.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/upper.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/startswith.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/split.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/replace.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/length.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/includes & contains.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/endswith.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/count.md",

@@ -5,7 +5,7 @@
 catalogo = [{}]
 indice = 0
 while True:
-    nova_chave = input("Digite um nome para a nova chave ou 0 para finalizar: ")
+    nova_chave = input("Digite um nome para a nova chave ou 0 para finalizar: ").strip()
     if nova_chave == "0":
         print("Você finalizou o sistema!")
         break
