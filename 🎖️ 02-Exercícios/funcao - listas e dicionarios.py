@@ -18,3 +18,4 @@ while True:
         catalogo[indice][nova_chave] = valor
         indice += 1
         catalogo.append({})
+        print(catalogo)
