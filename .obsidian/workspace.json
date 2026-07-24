@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/index.md",
+                "file": "📚 01-Conhecimentos/Funções/Funções Nativas/enumerate.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "enumerate"
             }
           }
         ]
@@ -74,7 +74,8 @@
               "title": "Marcadores"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -204,10 +205,11 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Funções/Funções Nativas/enumerate.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/index.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/insert.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/sort.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/index.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/items.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/trim & strip.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
@@ -229,7 +231,6 @@
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/append.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/values.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/setdefault.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/popitem.md",
     "🎖️ 02-Exercícios/funcao - listas e dicionarios.py",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas",

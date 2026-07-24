@@ -28,8 +28,8 @@ while True:
         print(f"\nValor {valor} adicionado à chave {nova_chave} com sucesso!")
         catalogo[indice][nova_chave] = valor
     elif opcao == "4":
-        for dic in catalogo:
-            exibir_produto(catalogo[dic])
+        for i, dic in enumerate(catalogo):
+            exibir_produto(catalogo[i])
     elif opcao.isdigit():
         print("Apenas os números 1, 2 e 3 são aceitos neste controle")
 
