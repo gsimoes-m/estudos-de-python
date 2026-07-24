@@ -34,8 +34,3 @@ Módulo 9 — Programação Orientada a Objetos
     herança
     encapsulamento
 
-Módulo 10 — Boas Práticas
-    PEP8
-    organização de código
-    docstrings
-    testes
