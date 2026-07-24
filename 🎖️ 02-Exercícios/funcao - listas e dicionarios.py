@@ -3,7 +3,7 @@
 # um de forma organizada.
 def exibir_produto(valor):
    for chave, produto in valor.items():
-       print(f"{chave.capitalize}: {produto}")
+       print(f"{chave.capitalize()}: {produto}")
 
 
 #def listar_todos(lista_produtos):
@@ -25,10 +25,10 @@ while True:
         nova_chave = input("Digite sua nova chave de dicionário: ").strip()
         print(f"Nova chave de dicionário {nova_chave} cadastrada com sucesso!")
         valor = input(f"\nQual valor você quer agregar à {nova_chave}: ")
-        print(f"Valor {valor} adicionado à chave {nova_chave} com sucesso!")
+        print(f"\nValor {valor} adicionado à chave {nova_chave} com sucesso!")
         catalogo[indice][nova_chave] = valor
     elif opcao == "4":
-        exibir_produto(catalogo[indice[nova_chave]])
+        exibir_produto(catalogo[nova_chave])
     elif opcao.isdigit():
         print("Apenas os números 1, 2 e 3 são aceitos neste controle")
 
