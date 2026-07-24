@@ -187,7 +187,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -203,6 +204,7 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "🎖️ 02-Exercícios/funcao - listas e dicionarios.py",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/find & indexOf.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/startswith.md",
@@ -233,7 +235,6 @@
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/remove.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/index.md",
     "📚 01-Conhecimentos/Controle de Fluxo/for range.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "copilot/copilot-conversations",
     "copilot",
     "plugins",
