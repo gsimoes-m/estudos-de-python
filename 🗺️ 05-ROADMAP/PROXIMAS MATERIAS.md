@@ -1,6 +1,9 @@
 Python Aplicado
 
-
+Módulo 4 - Classes
+	match
+	pass
+	__init__
 Módulo 5 - Bibliotecas
 	math
 	pandas
