@@ -94,11 +94,11 @@ São Paulo
 ## Veja também
 
 - [[Dicionários]]
-- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/copy|copy]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/copy|copy]]
 - [[get]]
 - [[items]]
 - [[keys]]
-- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop|pop]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/pop|pop]]
 - [[popitem]]
 - [[setdefault]]
 - [[values]]

@@ -38,7 +38,7 @@ print(nomes)
 - [[Métodos de Listas]]
 - [[append]]]
 - [[insert]]
-- [[📚 01-Conhecimentos/Estrutura de Dados/Métodos de Listas/pop|pop]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/pop|pop]]
 - [[enumerate]]
 - [[For]]
 - [[Tuplas]]
