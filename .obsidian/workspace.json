@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/items.md",
+                "file": "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "items"
+              "title": "index"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/items.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/trim & strip.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/upper.md",
@@ -229,7 +230,6 @@
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/setdefault.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/popitem.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/pop.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários/keys.md",
     "🎖️ 02-Exercícios/funcao - listas e dicionarios.py",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas",

@@ -11,7 +11,7 @@ def exibir_produto(valor):
 catalogo = [{}]
 indice = 0
 while True:
-    opcao = input("1. Controle do Primeiro Dicionário | 2. Finalizar um Dicionário | 3. Sair do sistema | 4. Função de Exibição de Produtos ").strip()
+    opcao = input("1. Controle do Dicionário Atual | 2. Finalizar um Dicionário | 3. Sair do sistema | 4. Função de Exibição de Produtos ").strip()
     if opcao == "3":
         print("Você finalizou o sistema!")
         print(catalogo)
@@ -28,7 +28,7 @@ while True:
         print(f"\nValor {valor} adicionado à chave {nova_chave} com sucesso!")
         catalogo[indice][nova_chave] = valor
     elif opcao == "4":
-        exibir_produto(catalogo[nova_chave])
+        exibir_produto(catalogo)
     elif opcao.isdigit():
         print("Apenas os números 1, 2 e 3 são aceitos neste controle")
 
