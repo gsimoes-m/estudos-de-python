@@ -65,4 +65,4 @@ ValueError
 
 - [[Listas]]
 - [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/pop|pop]]
-- [[count]]
+- [[📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/count]]
