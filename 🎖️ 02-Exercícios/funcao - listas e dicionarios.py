@@ -1,7 +1,12 @@
 #Criar uma função que percorra uma lista de dicionários usando um 
 # loop e utilize uma outra função para mostrar cada produto um por 
 # um de forma organizada.
+def exibir_produto(produtos):
+    for chave, produto in produtos.items():
+        print(f"{chave.capitalize}: {produto}")
 
+
+def listar_todos(lista_produtos)
 catalogo = [{}]
 indice = 0
 while True:
@@ -18,4 +23,3 @@ while True:
         catalogo[indice][nova_chave] = valor
         indice += 1
         catalogo.append({})
-        print(catalogo)
