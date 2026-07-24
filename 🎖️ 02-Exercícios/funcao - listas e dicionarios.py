@@ -29,7 +29,7 @@ while True:
         catalogo[indice][nova_chave] = valor
     elif opcao == "4":
         for dic in catalogo:
-            exibir_produto(catalogo[indice])
+            exibir_produto(catalogo[dic])
     elif opcao.isdigit():
         print("Apenas os números 1, 2 e 3 são aceitos neste controle")
 
