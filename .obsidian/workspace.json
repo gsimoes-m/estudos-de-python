@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/count.md",
+                "file": "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/find & indexOf.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "count"
+              "title": "find & indexOf"
             }
           }
         ]
@@ -203,16 +203,17 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Controle de Fluxo/Condições.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/find & indexOf.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/count.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/isdigit & isalpha.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/length.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/split.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/trim & strip.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/includes & contains.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/find & indexOf.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/replace.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/upper.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/count.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Strings.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas",
@@ -233,7 +234,6 @@
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/insert.md",
     "pop().md",
-    "copilot/copilot-conversations/how_can_i_hide_the_copilots_prompts._They_are_appearing@20260723_000808.md",
     "copilot/copilot-conversations",
     "copilot",
     "plugins",
