@@ -40,3 +40,4 @@ for numero in range(5):
 - [[Break]]
 - [[For]]
 - [[While]]
+- [[try-except-finally]]

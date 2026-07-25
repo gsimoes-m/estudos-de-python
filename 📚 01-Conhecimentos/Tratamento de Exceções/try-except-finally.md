@@ -40,3 +40,9 @@ finally:
 - `except` executa caso ocorra um erro.
 - `finally` sempre será executado.
 - É possível utilizar vários `except`.
+
+
+## Veja também
+
+[[continue]]
+[[for]]

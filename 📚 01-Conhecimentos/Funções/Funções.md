@@ -54,3 +54,7 @@ Uma função possui:
 - [[Parâmetros]]
 - [[Return]]
 - [[Escopo]]
+- [[enumerate]]
+- [[len]]
+- [[range]]
+- [[type]]

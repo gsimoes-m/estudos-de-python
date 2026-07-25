@@ -44,4 +44,3 @@ for numero in range(1, 6):
 
 - [[For]]
 - [[enumerate]]
-- [[Funções Nativas]]
