@@ -25,3 +25,11 @@ Objetos que foram criados para um sistema podem ser reaproveitados para outros s
 # - N de Natural
 
 Mais fácil de entender. Maior atenção às funcionalidades do que aos detalhes de implementação.
+
+
+# Veja também
+
+- [[Vantagens da OOP]]
+- [[Diferença entre OOP, OOAD E UML]]
+- [[História das Classes]]
+- [[Funções]]
