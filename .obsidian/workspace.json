@@ -11,10 +11,14 @@
             "id": "0184659411d7dc17",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Visualização em gráfico"
+              "type": "markdown",
+              "state": {
+                "file": "📚 01-Conhecimentos/Programação Orientada ao Objeto/Classes e Objetos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Classes e Objetos"
             }
           }
         ]
@@ -75,8 +79,7 @@
               "title": "Marcadores"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "horizontal",
@@ -206,6 +209,11 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Classes/Vantagens da OOP.md",
+    "📚 01-Conhecimentos/Classes/História das Classes.md",
+    "📚 01-Conhecimentos/Classes/Diferença entre OOP, OOAD E UML.md",
+    "📚 01-Conhecimentos/Classes",
+    "🎖️ 02-Exercícios/criação de classes 1.py",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Vantagens da OOP.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/História das Classes.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Diferença entre OOP, OOAD E UML.md",
@@ -232,15 +240,11 @@
     "📚 01-Conhecimentos/Tratamento de Exceções/try-except-finally.md",
     "📚 01-Conhecimentos/Controle de Fluxo/continue.md",
     "📚 01-Conhecimentos/Controle de Fluxo/Condições.md",
-    "📚 01-Conhecimentos/Funções/Funções Nativas/enumerate.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/index.md",
     "🎖️ 02-Exercícios/funcao - listas e dicionarios.py",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários",
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings",
-    "copilot/copilot-conversations",
-    "copilot",
-    "plugins"
+    "copilot/copilot-conversations"
   ]
 }
