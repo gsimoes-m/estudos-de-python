@@ -28,7 +28,13 @@ Coisas que posso fazer - > **Métodos**
 | + tamanho<br>+ peso<br>+massa              |
 | + cozinhar()<br>+ comer()<br>+ confeitar() |
 
+# Estrutura Básica no Código
 
+```python
+# Declaração de Classes
+
+
+```
 
 # Veja também
 
