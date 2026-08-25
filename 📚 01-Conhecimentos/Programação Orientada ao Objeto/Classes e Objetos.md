@@ -92,4 +92,9 @@ Dessa maneira, o código fica muito mais limpo e agradável do que o primeiro ex
 - [[def]]
 - [[Retorno Múltiplo]]
 - [[Return]]
+- [[Atributos Especiais]]
+- [[Métodos]]
+- [[Parâmetros]]
+- [[Argumentos]]
+ 
 
