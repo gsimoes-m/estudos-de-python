@@ -88,3 +88,8 @@ Dessa maneira, o código fica muito mais limpo e agradável do que o primeiro ex
 - [[Diferença entre OOP, OOAD E UML]]
 - [[História das Classes]]
 - [[Funções]]
+- [[Métodos de Classes]]
+- [[def]]
+- [[Retorno Múltiplo]]
+- [[Return]]
+

@@ -33,3 +33,4 @@ Mais fácil de entender. Maior atenção às funcionalidades do que aos detalhes
 - [[Diferença entre OOP, OOAD E UML]]
 - [[História das Classes]]
 - [[Funções]]
+- [[Métodos de Classes]]
