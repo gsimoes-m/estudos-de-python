@@ -16,6 +16,9 @@ Como por exemplo, temos:
 
 ## Veja também:
 
-[[Métodos de Classes]]
-[[Variáveis]]
-[[Métodos]]
+- [[Métodos de Classes]]
+- [[Variáveis]]
+- [[Métodos]]
+- [[Classes e Objetos]]
+
+

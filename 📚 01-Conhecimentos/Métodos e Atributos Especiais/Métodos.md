@@ -16,6 +16,8 @@ Para tanto, ao longo deste aprendizado, foram repassados os métodos:
 
 ## Veja também:
 
-[[Atributos Especiais]]
-[[Variáveis]]
-[[Métodos]]
+- [[Atributos Especiais]]
+- [[Variáveis]]
+- [[Métodos]]
+- [[Classes e Objetos]]
+

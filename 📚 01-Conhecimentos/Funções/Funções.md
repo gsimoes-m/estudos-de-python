@@ -55,4 +55,3 @@ Uma função possui:
 - [[Return]]
 - [[Escopo]]
 - [[Argumentos]]
-- [[]]
