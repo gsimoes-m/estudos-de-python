@@ -192,7 +192,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -206,7 +206,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0184659411d7dc17",
+  "active": "0c58a504424d13a8",
   "lastOpenFiles": [
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "📚 01-Conhecimentos/Métodos e Atributos Especiais/Métodos.md",
