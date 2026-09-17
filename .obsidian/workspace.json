@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
+                "file": "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/append.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Métodos de Listas"
+              "title": "append"
             }
           }
         ]
@@ -208,6 +208,7 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "📚 01-Conhecimentos/Métodos e Atributos Especiais/Métodos.md",
     "📚 01-Conhecimentos/Bibliotecas/rich.md",
     "🎖️ 02-Exercícios/desafio 19.py",
