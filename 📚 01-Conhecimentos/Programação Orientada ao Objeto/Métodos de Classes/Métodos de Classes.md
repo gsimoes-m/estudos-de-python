@@ -1,5 +1,5 @@
 
-São funções declaradas dentro de uma classe que pertencem e operam sobre a calsse como um todo, e não sobre os objetos (instâncias) individuais geradas por ela.
+São funções declaradas dentro de uma classe que pertencem e operam sobre a classe como um todo, e não sobre os objetos (instâncias) individuais geradas por ela.
 
 
 ## Do que se trata?

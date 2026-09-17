@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/append.md",
+                "file": "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "append"
+              "title": "lower"
             }
           }
         ]
@@ -192,7 +192,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -206,10 +207,14 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c58a504424d13a8",
+  "active": "0184659411d7dc17",
   "lastOpenFiles": [
-    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Tuplas.md",
+    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/Métodos de Classes.md",
     "📚 01-Conhecimentos/Métodos e Atributos Especiais/Métodos.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/sort.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas/append.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "📚 01-Conhecimentos/Bibliotecas/rich.md",
     "🎖️ 02-Exercícios/desafio 19.py",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/__str__.md",
@@ -220,7 +225,6 @@
     "📚 01-Conhecimentos/Funções/Funções.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/__dict__ e __getstate__.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/docstring.md",
-    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/Métodos de Classes.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Classes e Objetos.md",
     "📚 01-Conhecimentos/Funções/Funções Nativas/range.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/História das Classes.md",
@@ -240,9 +244,6 @@
     "Sem título.canvas",
     "2026-08-12.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Dicionários.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/includes & contains.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/endswith.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/capitalize.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto",
     "🎖️ 02-Exercícios/funcao - listas e dicionarios.py"
   ]
