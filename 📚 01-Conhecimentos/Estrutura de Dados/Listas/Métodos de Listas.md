@@ -8,17 +8,17 @@ Os métodos permitem adicionar, remover, consultar e organizar os elementos de u
 
 ## Métodos
 
-| Método | Descrição |
-|---------|-----------|
-| `append()` | Adiciona ao final |
-| `insert()` | Insere em uma posição |
-| `pop()` | Remove um elemento |
-| `remove()` | Remove pelo valor |
-| `sort()` | Ordena a lista |
-| `reverse()` | Inverte a ordem |
-| `index()` | Retorna o índice |
-| `count()` | Conta ocorrências |
-| `copy()` | Cria uma cópia |
+| Método      | Descrição             |
+| ----------- | --------------------- |
+| `append()`  | Adiciona ao final     |
+| `insert()`  | Insere em uma posição |
+| `pop()`     | Remove um elemento    |
+| `remove()`  | Remove pelo valor     |
+| `sort()`    | Ordena a lista        |
+| `reverse()` | Inverte a ordem       |
+| `index()`   | Retorna o índice      |
+| `count()`   | Conta ocorrências     |
+| `copy()`    | Cria uma cópia        |
 
 ---
 
