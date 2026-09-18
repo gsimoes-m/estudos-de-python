@@ -50,5 +50,5 @@ Digite sua idade: 20
 - [[Input]]
 - [[int]]
 - [[float]]
-- [[str]]
+- [[📚 01-Conhecimentos/Fundamentos/Tipos de Dados/str]]
 - [[bool]]

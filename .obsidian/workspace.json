@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
+                "file": "📚 01-Conhecimentos/Funções/Funções Nativas/str.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "lower"
+              "title": "str"
             }
           }
         ]
@@ -209,9 +209,12 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/__str__.md",
+    "📚 01-Conhecimentos/Funções/Funções Nativas/str.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Strings.md",
+    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
     "📚 01-Conhecimentos/Tratamento de Exceções/try-except-finally.md",
     "📚 01-Conhecimentos/Controle de Fluxo/continue.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
     "🎖️ 02-Exercícios/desafio 20.py",
     "📚 01-Conhecimentos/Estrutura de Dados/Tuplas.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/Métodos de Classes.md",
@@ -221,7 +224,6 @@
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "📚 01-Conhecimentos/Bibliotecas/rich.md",
     "🎖️ 02-Exercícios/desafio 19.py",
-    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/__str__.md",
     "📚 01-Conhecimentos/Métodos e Atributos Especiais/Atributos Especiais.md",
     "🎖️ 02-Exercícios/desafio 18.py",
     "🎖️ 02-Exercícios/EX003.py",
@@ -239,8 +241,6 @@
     "📚 01-Conhecimentos/Métodos e Atributos Especiais",
     "📚 01-Conhecimentos/Estrutura de Dados/Sem título",
     "📚 01-Conhecimentos/Classes/Vantagens da OOP.md",
-    "📚 01-Conhecimentos/Classes/História das Classes.md",
-    "📚 01-Conhecimentos/Classes/Diferença entre OOP, OOAD E UML.md",
     "📚 01-Conhecimentos/Classes",
     "🎖️ 02-Exercícios/criação de classes 1.py",
     "Sem título.base",

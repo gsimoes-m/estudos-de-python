@@ -40,6 +40,6 @@ float(4.5)
 
 
 - [[Tipos de dados]]
-- [[str]]
+- [[📚 01-Conhecimentos/Fundamentos/Tipos de Dados/str]]
 - [[bool]]
 - [[float]]
