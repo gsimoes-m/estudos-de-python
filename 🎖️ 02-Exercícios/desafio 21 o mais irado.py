@@ -9,6 +9,9 @@ class Caneta:
 
     def destampar(self):
         self.tampa = False
+    
+    def tampar(self):
+        self.tampa = True
 
     def escrever(self, texto):
         if self.tampa == False:
