@@ -46,17 +46,25 @@ class Caneta:
             elif cor_ajustada == "verde":
                 print(f"A [green]{texto}[/] está tampada!")
 
+    def quebrar_linha(self, quantia):
+        texto = f''
+        while quantia > 0:
+            print(texto)
+            quantia -= 1
+
 
 c1 = Caneta('Azul')
 c1.escrever('Bomdia Pessoal')
 
 c2 = Caneta('Vermelho')
 c2.destampar()
+c2.quebrar_linha(3)
 c2.escrever('Venho anunciar')
 
 c3 = Caneta('Amarelo')
 c3.escrever('67777')
 
 c4 = Caneta('Verde')
+c4.quebrar_linha(2)
 c4.destampar()
 c4.escrever('A RESENHA MAXIMA!!!!!')
