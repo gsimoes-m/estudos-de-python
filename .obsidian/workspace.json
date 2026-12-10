@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/super().md",
+                "file": "📚 01-Conhecimentos/Métodos e Atributos Especiais/Métodos.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "super()"
+              "title": "Métodos"
             }
           }
         ]
@@ -209,12 +209,13 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Métodos e Atributos Especiais/Atributos Especiais.md",
+    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/__str__.md",
+    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/super().md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/Sem título.md",
     "📚 01-Conhecimentos/Controle de Fluxo/match e case.md",
     "📚 01-Conhecimentos/Funções/Funções Nativas/str.md",
-    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/super().md",
     "🎖️ 02-Exercícios/desafio 21 o mais irado.py",
-    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/__str__.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Strings.md",
     "📚 01-Conhecimentos/Estrutura de Dados/Strings/Métodos de Strings/lower.md",
     "📚 01-Conhecimentos/Tratamento de Exceções/try-except-finally.md",
@@ -228,7 +229,6 @@
     "📚 01-Conhecimentos/Estrutura de Dados/Listas/Métodos de Listas.md",
     "📚 01-Conhecimentos/Bibliotecas/rich.md",
     "🎖️ 02-Exercícios/desafio 19.py",
-    "📚 01-Conhecimentos/Métodos e Atributos Especiais/Atributos Especiais.md",
     "🎖️ 02-Exercícios/desafio 18.py",
     "🎖️ 02-Exercícios/EX003.py",
     "📚 01-Conhecimentos/Fundamentos/Input.md",
