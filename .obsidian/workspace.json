@@ -192,7 +192,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -208,6 +209,8 @@
   },
   "active": "0184659411d7dc17",
   "lastOpenFiles": [
+    "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/Sem título.md",
+    "📚 01-Conhecimentos/Controle de Fluxo/match e case.md",
     "📚 01-Conhecimentos/Funções/Funções Nativas/str.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Métodos de Classes/super().md",
     "🎖️ 02-Exercícios/desafio 21 o mais irado.py",
@@ -237,8 +240,6 @@
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/História das Classes.md",
     "📚 01-Conhecimentos/Programação Orientada ao Objeto/Vantagens da OOP.md",
     "📚 01-Conhecimentos/Controle de Fluxo/for.md",
-    "📚 01-Conhecimentos/Fundamentos/Tipos de Dados/str.md",
-    "📚 01-Conhecimentos/Estrutura de Dados/Dicionários/Métodos de Dicionários.md",
     "📚 01-Conhecimentos/Métodos e Atributos Especiais",
     "📚 01-Conhecimentos/Estrutura de Dados/Sem título",
     "📚 01-Conhecimentos/Classes",
