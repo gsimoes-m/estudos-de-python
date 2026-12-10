@@ -15,3 +15,11 @@ class Cachorro(Animal):
         self.nome = nome              # adiciona o atributo da classe filha
 
 ```
+
+É criada a superclasse "Animal", que possui como atributo "Espécie";
+A subclasse "Cachorro" é criada e herda o atributo "Espécie" da superclasse, por meio de:
+```python
+super().__init__("Canino")
+```
+
+Com isso, ao declarar a class "Cachorro" sendo herdeira de "Animal", quando é inicializado a superclasse, ela associa a string "Canino" ao atributo "Espécie"
